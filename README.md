@@ -1,4 +1,4 @@
-# ¡Hola! 👋
+# ¡Hola, soy Sasha Garcia! 👋
 
 Soy estudiante de **Administración de Sistemas en Red**. Me interesa cómo funcionan y se protegen los sistemas y las redes.
 
